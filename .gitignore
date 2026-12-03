@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# light-bake intermediates (the web-ready results live in public/assets/bake)
+bake/in/
+bake/out/
+.playwright-mcp/
+*.log
+.DS_Store

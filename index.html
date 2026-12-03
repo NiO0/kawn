@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>كون | شركة تسويق إلكتروني سعودية</title>
+    <meta
+      name="description"
+      content="كون شركة تسويق إلكتروني سعودية تجمع المحتوى والتصميم والإعلانات وتجربتك الرقمية في خطة واحدة."
+    />
+    <meta name="theme-color" content="#EEF1F6" />
+    <link rel="icon" type="image/png" href="/assets/logo-coral.png" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <img src="/assets/logo-navy.png" alt="" width="132" height="85" />
+        <div class="loader__bar"><i id="loader-bar"></i></div>
+        <p class="loader__txt">نجهّز المركبة للانطلاق…</p>
+      </div>
+    </div>
+
+    <!-- 3D stage -->
+    <canvas id="webgl" aria-hidden="true"></canvas>
+
+    <!-- Top navigation -->
+    <header class="nav">
+      <a class="nav__logo" href="/" aria-label="كون — الرئيسية">
+        <img src="/assets/logo-navy.png" srcset="/assets/logo-navy.png 1x, /assets/logo-navy@2x.png 2x" alt="كون" width="56" height="36" />
+      </a>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav__links">
+          <li><a href="/" class="is-current">الرئيسية</a></li>
+          <li><a href="/about">من نحن</a></li>
+          <li><a href="#services" data-jump="services">خدماتنا</a></li>
+          <li><a href="/contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="/contact">احجز استشارتك المجانية</a>
+    </header>
+
+    <!-- Journey rail (sections) -->
+    <nav class="rail" id="rail" aria-label="محطات الرحلة"></nav>
+
+    <!-- HUD readout -->
+    <div class="readout" id="readout" aria-hidden="true">
+      <span class="readout__deck" id="readout-deck">DECK 01 · BRIDGE</span>
+      <span class="readout__bar"><i id="readout-fill"></i></span>
+      <span class="readout__pct" id="readout-pct">000</span>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hint" id="hint" aria-hidden="true">
+      <span>مرّر لبدء الرحلة</span>
+      <i></i>
+    </div>
+
+    <!-- Planet labels (overview) + planet navigator are generated in hud.js -->
+    <div class="plabels" id="plabels" aria-hidden="true"></div>
+    <div class="pnav" id="pnav" aria-label="الكواكب الثمانية"></div>
+
+    <!-- ===== Story panels (fixed overlays, driven by scroll) ===== -->
+
+    <!-- 01 Hero -->
+    <section class="panel panel--hero" data-panel="hero" id="hero">
+      <div class="card card--hero">
+        <p class="eyebrow r"><span class="idx">01</span><span>كون · شركة تسويق إلكتروني سعودية</span></p>
+        <h1 class="r">من جوهر علامتك..<br /><span class="accent">يبدأ كونها</span></h1>
+        <p class="lead r">
+          كون شركة تسويق إلكتروني سعودية تجمع المحتوى والتصميم والإعلانات وتجربتك الرقمية في خطة واحدة، عشان ما
+          يضيع صوتك في الزحام، ويوصل نور علامتك للعميل اللي يدوّر عليك.
+        </p>
+        <div class="actions r">
+          <a class="btn btn--primary" href="/contact">احجز استشارتك المجانية</a>
+          <a class="btn btn--ghost" href="#services" data-jump="planet-0">
+            ابدأ الرحلة
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 About -->
+    <section class="panel" data-panel="about" id="about">
+      <div class="card">
+        <p class="eyebrow r"><span class="idx">02</span><span>معنى كون</span></p>
+        <h2 class="r">كون واحد..<br />لحضور متكامل</h2>
+        <p class="lead r">
+          كون تعني الوجود والاتساع. وحنا نؤمن إن حضور علامتك يتّسع يوم يكون مبنيًّا على ما يميّزها. عشان كذا نبدأ
+          بفهم جوهرها، ونصوغه في هوية ورسالة واضحة، ثم نربط محتواها وحملاتها ومنصاتها بهذا الأساس، عشان كل ظهور يبني
+          على اللي قبله ويخلّيها أقرب لجمهورها.
+        </p>
+        <div class="actions r">
+          <a class="btn btn--ghost" href="/about">
+            تعرّف على كون
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Services intro -->
+    <section class="panel" data-panel="services" id="services">
+      <div class="card">
+        <p class="eyebrow r"><span class="idx">03</span><span>الكواكب الثمانية</span></p>
+        <h2 class="r">ثمانية كواكب<br />تدور حول هدفك</h2>
+        <p class="lead r">
+          لكل خدمة دور في حضور علامتك، ولكل مشروع بداية تناسبه. اكتشف وش تقدّم لك كل خدمة، وكيف تتكامل مع احتياجك،
+          واختر من وين تبدأ رحلتك معنا.
+        </p>
+        <p class="note r">
+          <svg class="ico ico--down" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10l6 6 6-6" /></svg>
+          مرّر عشان نقرّب من كل كوكب
+        </p>
+      </div>
+    </section>
+
+    <!-- 03.x Planet panels are generated from src/content.js -->
+    <div id="planet-panels"></div>
+
+    <!-- 04 Why Kawn -->
+    <section class="panel panel--why" data-panel="why" id="why">
+      <div class="card">
+        <p class="eyebrow r"><span class="idx">04</span><span>ليش كون؟</span></p>
+        <h2 class="r">كواكب كثيرة..<br />وجاذبية واحدة تجمعها</h2>
+        <p class="lead r">نجمع كل التفاصيل اللي تخلّي خدماتك تشتغل كفريق واحد، في خطة تعرف اتجاهها</p>
+        <ol class="points" id="why-points"></ol>
+        <div class="actions r">
+          <a class="btn btn--ghost" href="/about">
+            تعرّف على طريقة عملنا
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll track: gives the page its height; the camera follows scroll progress -->
+    <main id="track" aria-hidden="true"></main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

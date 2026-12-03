@@ -1,0 +1,27 @@
+{
+  "version": 1796292427123,
+  "glb": "ship.glb",
+  "rooms": {
+    "bridge": {
+      "file": "bridge.webp",
+      "scale": 9.733967121124268,
+      "median": 0.19161270822710866,
+      "width": 1024,
+      "height": 1024
+    },
+    "corridor": {
+      "file": "corridor.webp",
+      "scale": 13.480193935775757,
+      "median": 0.17263377463549262,
+      "width": 1024,
+      "height": 1024
+    },
+    "chamber": {
+      "file": "chamber.webp",
+      "scale": 13.522288735961913,
+      "median": 0.2141139005971384,
+      "width": 1024,
+      "height": 1024
+    }
+  }
+}
